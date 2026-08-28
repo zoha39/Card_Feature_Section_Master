@@ -1,0 +1,130 @@
+@import url("https://googleapis.com");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  padding: 2rem 2rem;
+}
+
+.headingone {
+  font-weight: lighter;
+  color: rgb(75, 75, 74);
+  margin: 0.5rem;
+}
+
+.headingtwo {
+  font-weight: bold;
+  color: rgb(79, 78, 78);
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: medium;
+  color: rgb(75, 75, 74);
+  max-width: 550px;
+  margin: 0 auto 4rem;
+  line-height: 1.5;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 1rem;
+  padding: 2rem;
+  background-color: white;
+  border: 1px solid rgb(249, 246, 246);
+  border-radius: 10px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  position: relative;
+}
+
+img {
+  align-self: flex-end;
+  margin-top: auto;
+}
+
+.card-cyan {
+  border-top: 5px solid hsl(180, 62%, 55%);
+}
+
+.card-red {
+  border-top: 5px solid hsl(0, 78%, 62%);
+}
+
+.card-orange {
+  border-top: 5px solid hsl(34, 97%, 64%);
+}
+
+.card-blue {
+  border-top: 5px solid hsl(212, 86%, 64%);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    max-width: 1100px;
+    margin-inline: auto;
+    gap: 2rem;
+  }
+
+  .card-cyan {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+
+  .card-red {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .card-orange {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .card-blue {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 750px;
+    margin-inline: auto;
+  }
+
+  .card {
+    margin: 0;
+    padding: 2rem;
+  }
+
+  .card-cyan,
+  .card-red,
+  .card-orange,
+  .card-blue {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
